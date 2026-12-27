@@ -1,34 +1,34 @@
 # 📊 Flow Hub — Weekly Downloads Report
 
-_Generated 2026-12-26 10:27:18 UTC · Week of **2026-12-19** to **2026-12-25**, compared against **2026-12-12** to **2026-12-18**_
+_Generated 2026-12-27 10:36:30 UTC · Week of **2026-12-20** to **2026-12-26**, compared against **2026-12-13** to **2026-12-19**_
 
 ## Summary
 
-- **Total downloads (7d):** 289 (▼ 41.4% vs previous week)
+- **Total downloads (7d):** 313 (▼ 25.1% vs previous week)
 - **Packages tracked:** 16
-- **🏆 Top package:** `@flowhub/email` — 163 downloads
-- **🚀 Fastest growing:** `@flowhub/email` — ▲ 207.5%
+- **🏆 Top package:** `@flowhub/email` — 171 downloads
+- **🚀 Fastest growing:** `@flowhub/email` — ▲ 297.7%
 
 ## Package Breakdown
 
 | Rank | Package | Version | Downloads (7d) | Previous week | Change |
 |---|---|---|---|---|---|
-| 🥇 | [`@flowhub/email`](https://www.npmjs.com/package/@flowhub/email) | 0.0.2 | 163 | 53 | ▲ 207.5% |
-| 🥈 | [`@flowhub/sms`](https://www.npmjs.com/package/@flowhub/sms) | 0.0.2 | 22 | 34 | ▼ 35.3% |
-| 🥉 | [`@flowhub/cli`](https://www.npmjs.com/package/@flowhub/cli) | 0.0.3 | 19 | 43 | ▼ 55.8% |
-| 4 | [`@flowhub/otp`](https://www.npmjs.com/package/@flowhub/otp) | 0.0.3 | 15 | 45 | ▼ 66.7% |
-| 5 | [`@flowhub/errors`](https://www.npmjs.com/package/@flowhub/errors) | 0.0.2 | 11 | 29 | ▼ 62.1% |
-| 6 | [`@flowhub/storage`](https://www.npmjs.com/package/@flowhub/storage) | 0.0.2 | 8 | 25 | ▼ 68.0% |
-| 7 | [`@flowhub/config`](https://www.npmjs.com/package/@flowhub/config) | 0.0.2 | 7 | 26 | ▼ 73.1% |
-| 8 | [`@flowhub/retry`](https://www.npmjs.com/package/@flowhub/retry) | 0.0.2 | 7 | 29 | ▼ 75.9% |
-| 9 | [`@flowhub/webhook`](https://www.npmjs.com/package/@flowhub/webhook) | 0.0.2 | 7 | 29 | ▼ 75.9% |
-| 10 | [`@flowhub/queue`](https://www.npmjs.com/package/@flowhub/queue) | 0.0.2 | 6 | 23 | ▼ 73.9% |
-| 11 | [`@flowhub/cache`](https://www.npmjs.com/package/@flowhub/cache) | 0.0.2 | 5 | 37 | ▼ 86.5% |
-| 12 | [`@flowhub/express`](https://www.npmjs.com/package/@flowhub/express) | 0.0.2 | 5 | 29 | ▼ 82.8% |
-| 13 | [`@flowhub/oauth`](https://www.npmjs.com/package/@flowhub/oauth) | 0.0.2 | 5 | 25 | ▼ 80.0% |
-| 14 | [`@flowhub/core`](https://www.npmjs.com/package/@flowhub/core) | 0.0.2 | 4 | 25 | ▼ 84.0% |
-| 15 | [`@flowhub/logger`](https://www.npmjs.com/package/@flowhub/logger) | 0.0.2 | 3 | 28 | ▼ 89.3% |
-| 16 | [`@flowhub/flowhub`](https://www.npmjs.com/package/@flowhub/flowhub) | 0.0.1 | 2 | 13 | ▼ 84.6% |
+| 🥇 | [`@flowhub/email`](https://www.npmjs.com/package/@flowhub/email) | 0.0.2 | 171 | 43 | ▲ 297.7% |
+| 🥈 | [`@flowhub/cli`](https://www.npmjs.com/package/@flowhub/cli) | 0.0.3 | 21 | 40 | ▼ 47.5% |
+| 🥉 | [`@flowhub/sms`](https://www.npmjs.com/package/@flowhub/sms) | 0.0.2 | 21 | 32 | ▼ 34.4% |
+| 4 | [`@flowhub/otp`](https://www.npmjs.com/package/@flowhub/otp) | 0.0.3 | 19 | 38 | ▼ 50.0% |
+| 5 | [`@flowhub/errors`](https://www.npmjs.com/package/@flowhub/errors) | 0.0.2 | 13 | 24 | ▼ 45.8% |
+| 6 | [`@flowhub/config`](https://www.npmjs.com/package/@flowhub/config) | 0.0.2 | 9 | 22 | ▼ 59.1% |
+| 7 | [`@flowhub/storage`](https://www.npmjs.com/package/@flowhub/storage) | 0.0.2 | 8 | 23 | ▼ 65.2% |
+| 8 | [`@flowhub/webhook`](https://www.npmjs.com/package/@flowhub/webhook) | 0.0.2 | 8 | 25 | ▼ 68.0% |
+| 9 | [`@flowhub/express`](https://www.npmjs.com/package/@flowhub/express) | 0.0.2 | 7 | 25 | ▼ 72.0% |
+| 10 | [`@flowhub/retry`](https://www.npmjs.com/package/@flowhub/retry) | 0.0.2 | 7 | 25 | ▼ 72.0% |
+| 11 | [`@flowhub/cache`](https://www.npmjs.com/package/@flowhub/cache) | 0.0.2 | 6 | 23 | ▼ 73.9% |
+| 12 | [`@flowhub/oauth`](https://www.npmjs.com/package/@flowhub/oauth) | 0.0.2 | 6 | 21 | ▼ 71.4% |
+| 13 | [`@flowhub/queue`](https://www.npmjs.com/package/@flowhub/queue) | 0.0.2 | 6 | 21 | ▼ 71.4% |
+| 14 | [`@flowhub/core`](https://www.npmjs.com/package/@flowhub/core) | 0.0.2 | 4 | 21 | ▼ 81.0% |
+| 15 | [`@flowhub/flowhub`](https://www.npmjs.com/package/@flowhub/flowhub) | 0.0.1 | 4 | 11 | ▼ 63.6% |
+| 16 | [`@flowhub/logger`](https://www.npmjs.com/package/@flowhub/logger) | 0.0.2 | 3 | 24 | ▼ 87.5% |
 
 ## Links
 
